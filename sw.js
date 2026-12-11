@@ -1,5 +1,5 @@
 const prefix = `shrimp-pwa:${self.registration.scope}:`;
-const cacheName = prefix + 'v1-11-kink-model';
+const cacheName = prefix + 'v1-12-six-options';
 const urls = ["index.html", "manifest.webmanifest", "icon-192-any.png", "icon-512-any.png", "icon-512-maskable.png"].map(asset => new URL(asset, self.registration.scope).href);
 const app = new URL('index.html', self.registration.scope).href;
 
